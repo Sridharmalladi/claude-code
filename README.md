@@ -1,5 +1,7 @@
 # Claude Code
 
+This is a fork of [Claude Code](https://github.com/anthropics/claude-code), Anthropic’s coding tool for the terminal. The installation and usage instructions below come from the upstream project.
+
 ![](https://img.shields.io/badge/Node.js-18%2B-brightgreen?style=flat-square) [![npm]](https://www.npmjs.com/package/@anthropic-ai/claude-code)
 
 [npm]: https://img.shields.io/npm/v/@anthropic-ai/claude-code.svg?style=flat-square
